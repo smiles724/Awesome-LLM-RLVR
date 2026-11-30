@@ -4322,6 +4322,9 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
 24. **Reinforcement Learning with Verifiable Rewards: GRPO’s Effective Loss, Dynamics, and Success Amplification.**  <2025.03>  
     *Youssef Mroueh.*  **arXiv**  
     [[Paper]](https://arxiv.org/abs/2503.06639)
+25. **Interleaved Reasoning for Large Language Models via Reinforcement Learning.**  <2025.05>
+    *Roy Xie, David Qiu, Deepak Gopinath, Dong Lin, Yanchao Sun, Chong Wang, Saloni Potdar, Bhuwan Dhingra.*  **NeurIPS 2025 MTI-LLM**
+    [[Paper]](https://arxiv.org/abs/2505.19640)
 
 <h4>2024</h4>
 
