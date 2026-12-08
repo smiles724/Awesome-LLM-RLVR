@@ -4499,6 +4499,9 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
 1. **Rethinking Self-Distillation for Multi-Teacher Capability Merging.**  <2026.10>  
     *Roy Xie, Dan Friedman, Feng Nan, Yukun Huang, Zhichao Xu, Chengjiu Zhang, Jun Xu, Manaal Faruqui, Vivek Rathod, Bhuwan Dhingra.*  **arXiv**  
     [[Paper]](https://arxiv.org/abs/2610.04272)
+2. **Endogenous Forgetting in RL Post-Training.**  <2026.11>  
+    *Jingyan Shen, Stephanie Milani, Akshay Krishnamurthy, Jordan T. Ash.*  **arXiv**  
+    [[Paper]](https://arxiv.org/abs/2611.35529)
 
 <h4>2025</h4>
 
