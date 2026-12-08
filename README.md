@@ -4347,6 +4347,9 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
 1. **Verifiable Rewards Beyond Math and Code: Lightweight Corpus-Grounded Process Supervision for Factual Question Answering.**   <2026.05>   
     *Shicheng Fan, Haochang Hao, Dehai Min, Weihao Liu, Philip S. Yu, Lu Cheng.*    **arXiv**   
     [[Paper]](https://arxiv.org/abs/2605.29648) [[Code]](https://github.com/shichengf/CorVer)
+2. **Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks.**  <2026.12>  
+    *Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke, Shuyi Wang, Felix Schwarzfischer, Ria Rosenauer, Min Chen, Xu Huang, Ben Burtenshaw, Carrie Chen, Patrick Butler, Binxu Li, Wenbo Chen, Hanchung Lee.*  **arXiv**  
+    [[Paper]](https://arxiv.org/abs/2612.07814)
 
 <h4>2025</h4>
 
