@@ -4350,6 +4350,9 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
 2. **Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks.**  <2026.12>  
     *Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke, Shuyi Wang, Felix Schwarzfischer, Ria Rosenauer, Min Chen, Xu Huang, Ben Burtenshaw, Carrie Chen, Patrick Butler, Binxu Li, Wenbo Chen, Hanchung Lee.*  **arXiv**  
     [[Paper]](https://arxiv.org/abs/2612.07814)
+3. **Probe with Participation Trophies: Random-Reward RL as a Probe of LLM Capability.**  <2026.10>  
+    *Yu Mao, Lei Yu, Zining Zhu, Yusheng Zheng, Haohang Li, Freda Shi, Yutong Yin, Zhaoran Wang, Jingcheng Niu.*  **arXiv**  
+    [[Paper]](https://arxiv.org/abs/2610.01066) [[Code]](https://github.com/mynotwo/rl-random-prob)
 
 <h4>2025</h4>
 
