@@ -41,6 +41,106 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
 ---
 
 ### 🔄 Auto-Fetched Recent Papers
+- **Predicting and Detecting RLVR Reward Hacking from the Verifier-Truth Gap** <2026-12-13>  
+  *Jiahao Cui, Wei Wang*. [[Paper]](https://arxiv.org/abs/2612.20932v1)
+- **DIGE: Granularity-Decoupled On-Policy Distillation for Reasoning Tasks** <2026-12-13>  
+  *Rongchuan Mu, Zexin Wang, Qianyu Wang, Jiafeng Liang, Haoyuan Xu, Zhenyu Hu, Zhihao Zhu, Yaqi Li, Chenxing Li, Liqun Liu, Ming Liu*. [[Paper]](https://arxiv.org/abs/2612.20878v1)
+- **Beyond Uniform Rewards: Shaping Margins at Decision Boundaries for Group Relative Policy Optimization** <2026-12-13>  
+  *Wenhao Dong, Jiexiang Wang, Lirong Gao, Jinglei Chen, Sheng Guo, Xiao-Ping Zhang*. [[Paper]](https://arxiv.org/abs/2612.20757v1)
+- **MO3: Reward-Triggered Expert Supervision during Reasoning Reinforcement Learning** <2026-12-13>  
+  *Meiru Ye, Xiti Zhao*. [[Paper]](https://arxiv.org/abs/2612.20453v1)
+- **VRef-STG: Precise Spatio-Temporal Grounding with Visual Reference** <2026-12-13>  
+  *Zeqing Wang, Xinyu Wei, Xuyang Liu, Shihao Wang, Kangrui Cen, Bairui Li, Lei Zhang*. [[Paper]](https://arxiv.org/abs/2612.20330v1)
+- **Can Video Generation Models Really Learn to Reason?** <2026-12-12>  
+  *Hongji Chen, Jingqi Tong, Hangcheng Li, Mingzhe Li, Yurong Mou, Yongzhuo Yang, Haowei Zhang, Zile Wang, Zhide Xie, Shenling Qiu, Ke Chen, Xiaomeng Hu, Chenglin Li, Shihan Dou, Hokin Deng, Yining Zheng, Tsung-Yi Ho, Jun Zhao, Xinchi Chen*. [[Paper]](https://arxiv.org/abs/2612.19990v1)
+- **DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding** <2026-12-12>  
+  *Wenyu Ruan, Hao Yan, Yuyi Zhang, Xiaojin Zhang, Minghui Liao, Yuliang Liu, Wei Chen, Xiang Bai*. [[Paper]](https://arxiv.org/abs/2612.19987v1)
+- **Cybersecurity Detection Classification with Reasoning-enabled Language Models** <2026-12-12>  
+  *Amol Khanna, Manu Nandan, Cristian Viorel Popa, Joan Pujol-Roig, Diana Bolocan, Laura Vasilie, Alexandru Apostu, Chase Helwig, Mihaela Gaman, Michael Brautbar, Edward Raff, Chase Midler, Sven Krasser*. [[Paper]](https://arxiv.org/abs/2607.28460v2)
+- **Which Way Does the Bias Go? The Implied Objectives of Reward-Dependent Sampling in RLVR** <2026-12-12>  
+  *Xiangyu Zhang*. [[Paper]](https://arxiv.org/abs/2612.14065v2)
+- **One Model, Two Verdicts: When GRPO Sharpens and When It Expands, Measured Against Exact Luck Baselines** <2026-12-11>  
+  *Zhenhao Zhang, Hancen Fan, Xinyi Yang*. [[Paper]](https://arxiv.org/abs/2612.19439v1)
+- **Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale** <2026-12-11>  
+  *Mannas AI, :, Durga Sankari S., Parshva Runwal, Hryadyansh Saraswat, Vatsal Hariramani, Mahir Jain, Aditya Ray Mishra, Uthamkumar, Lakshya Saini, Siddharth Panwar, Sandeep Singh*. [[Paper]](https://arxiv.org/abs/2612.19228v1)
+- **DiPO: Disentangled Perplexity Policy Optimization for Fine-grained Exploration-Exploitation Trade-Off** <2026-12-11>  
+  *Xiaofan Li, Ming Yang, Zhiyuan Ma, Shichao Ma, Jintao Du, Yu Cheng, Weiqiang Wang, Zhizhong Zhang, Xin Tan, Yanyun Qu, Lizhuang Ma, Yuan Xie*. [[Paper]](https://arxiv.org/abs/2604.13902v2)
+- **Budget-Distribution Reinforcement Learning (BDRL)** <2026-12-11>  
+  *Xiaomin Li, Aakash Goel, Shengjie Ma, Gaurav Mittal, Yu Hu*. [[Paper]](https://arxiv.org/abs/2612.18022v1)
+- **CurveRL: Principled Distribution-Aware Context Reweighting for LLM Reasoning** <2026-12-11>  
+  *Ke Sun, Yizhou Zhao, Jiayi Xin, Qi Long, Weijie Su*. [[Paper]](https://arxiv.org/abs/2605.24331v2)
+- **A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning** <2026-12-11>  
+  *Adrian Mircea Nenu, Satya Prakash Dash, Victor M. Yeom-Song, Yingxiao Huo, Beining Zhang, Yihe Zhou, Hossein Abdi, Brendan Bennett, Samuel Kaski, Mingfei Sun*. [[Paper]](https://arxiv.org/abs/2612.11873v3)
+- **Where Does the Entropy Go? An Entropy Ledger for Reinforcement Learning with Verifiable Rewards** <2026-12-10>  
+  *Runguo Li*. [[Paper]](https://arxiv.org/abs/2612.19194v1)
+- **The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient** <2026-12-10>  
+  *Yufa Zhou, Yu Li*. [[Paper]](https://arxiv.org/abs/2612.17722v1)
+- **On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models** <2026-12-10>  
+  *Tommaso Green, Ava Batchkala, Henry Conklin, Seraphina Goldfarb-Tarrant*. [[Paper]](https://arxiv.org/abs/2612.17319v1)
+- **From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking** <2026-12-10>  
+  *Cristian Gutierrez-Gomez, Arnau Ayguade, Bernat Homs, Emanuele Parisi, Razine Moundir Ghorab, Gokcen Kestor, Miquel Moreto, Dario Garcia-Gasulla*. [[Paper]](https://arxiv.org/abs/2612.17179v1)
+- **RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data** <2026-12-10>  
+  *Shahira K. C., Abhimanyu Prajapati, Sai Jagarlamudi, Sagar Bisht, Koleti Yashwanth Chowdary, C. Krishna Mohan*. [[Paper]](https://arxiv.org/abs/2612.14150v2)
+- **Beyond Entropy: Self-Diagnostic Multi-Role Token Optimization for Video Reasoning** <2026-12-10>  
+  *Yudong Han, Yong Wang, Zaiquan Yang, Liang Lin, Chongyang Tao, Xiangxiang Chu, Liyuan Pan*. [[Paper]](https://arxiv.org/abs/2610.03400v5)
+- **How Fast Should a Model Commit to Supervision? Training Reasoning Models on the Tsallis Loss Continuum** <2026-12-09>  
+  *Chu-Cheng Lin, Eugene Ie*. [[Paper]](https://arxiv.org/abs/2604.25907v4)
+- **LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization** <2026-12-09>  
+  *Yingxiao Huo, Yihe Zhou, Adrian Mircea Nenu, Wendelin Böhmer, Mingfei Sun*. [[Paper]](https://arxiv.org/abs/2612.04462v2)
+- **ConRub-Med: Reinforcement Learning with Consensus Rubrics for Open-Ended Medical Question Answering** <2026-12-09>  
+  *Taojie Zhu, Yuan Xia, Tao Sun, Yizhi Wang, Yan Chen, Qunshan He, Tian Guan, Jian Wang, Jinjie Gu, Junwei Liu, Yonghong He*. [[Paper]](https://arxiv.org/abs/2608.10996v2)
+- **PATS: Policy-Aware Training Scaffolding for Agentic Reinforcement Learning** <2026-12-09>  
+  *Yipeng Shi, Zhipeng Ma, Yue Wang, Qitai Tan, Yang Li, Peng Chen, Zhengzhou Zhu*. [[Paper]](https://arxiv.org/abs/2607.21419v3)
+- **OfficeRL: Training Office-Editing Agents via Verified Task Synthesis** <2026-12-08>  
+  *Mingxuan Li, Jingbo Zhou, Le Zhang, Dejing Dou, Hua Wu*. [[Paper]](https://arxiv.org/abs/2612.13448v1)
+- **f-GRPO and Beyond: Divergence-Based Reinforcement Learning Algorithms for General LLM Alignment** <2026-12-08>  
+  *Rajdeep Haldar, Lantao Mei, Guang Lin, Yue Xing, Qifan Song*. [[Paper]](https://arxiv.org/abs/2602.05946v4)
+- **SCALECUA: Scaling Computer Use Agents with Verifiable Task Synthesis and Efficient Online RL** <2026-12-08>  
+  *Bowen Lv, Xiao Liu, Yanyu Ren, Hanyu Lai, Bohao Jing, Hanchen Zhang, Yanxiao Zhao, Shuntian Yao, Jie Tang, Yuxiao Dong*. [[Paper]](https://arxiv.org/abs/2607.11185v2)
+- **Safety Alignment for Reasoning Models via Segment-aware Reinforcement Learning with On-Policy Self-Reflective Distillation** <2026-12-08>  
+  *Yichen Sun, Qirui Liu, Licheng Pan, Xuekun Zhang, Lei Liu, Yue Shen, Zhixuan Chu*. [[Paper]](https://arxiv.org/abs/2612.12990v1)
+- **Summarize Before Grounding: Query-Guided Chunk Condensation for Long-Video Temporal Grounding** <2026-12-08>  
+  *Nanxing Hu, Xiaoyue Duan, Qiwei Yan, Kailin Lyu, Jinchao Zhang, Guoliang Kang*. [[Paper]](https://arxiv.org/abs/2609.34598v2)
+- **RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably** <2026-12-08>  
+  *Wenhao Lu, Josua Spisak, Jae Hee Lee, Stefan Wermter*. [[Paper]](https://arxiv.org/abs/2612.06002v2)
+- **Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs** <2026-12-08>  
+  *Zixuan Huang, Yang Zhou, Kaixuan Wang, Guli Zhang, Hongyan Xie, Yakun Zhu, Hao Geng, Xiaozhi Chen, Yikun Ban, Deqing Wang*. [[Paper]](https://arxiv.org/abs/2608.01755v3)
+- **Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR** <2026-12-07>  
+  *Jinyuan Zhang*. [[Paper]](https://arxiv.org/abs/2612.11646v1)
+- **Noisy Data is Destructive to Reinforcement Learning with Verifiable Rewards** <2026-12-07>  
+  *Yuxuan Zhu, Daniel Kang*. [[Paper]](https://arxiv.org/abs/2603.16140v3)
+- **Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning** <2026-12-07>  
+  *Han Song, Zhilin Wang, Xinshuai Guo, Zhiting Zhou, Zhiyang Liang, Yafu Li, Shunkai Zhang, Dolly Deng, Rongyuan Lin, Bo Li, Junjie Wu, Suncong Zheng, Songtao Lu, Yu Cheng*. [[Paper]](https://arxiv.org/abs/2612.11363v1)
+- **SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents** <2026-12-07>  
+  *Xiaozhe Yao, Saurav Banka, Richard Windesheim, Cedric Renggli, Shivaram Venkataraman, Ana Klimovic*. [[Paper]](https://arxiv.org/abs/2612.11230v1)
+- **Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR** <2026-12-07>  
+  *Zhijie Xia, Samuel Oliveira, Haruto Tanaka, A. Rupam Mahmood*. [[Paper]](https://arxiv.org/abs/2612.11064v1)
+- **When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents** <2026-12-07>  
+  *Ajitabh Kumar*. [[Paper]](https://arxiv.org/abs/2612.11854v1)
+- **Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure** <2026-12-07>  
+  *Zhening Li, Renfei Dang, Shujian Huang*. [[Paper]](https://arxiv.org/abs/2612.10679v1)
+- **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine** <2026-12-07>  
+  *Alejandro Lozano, Jeya Maria Jose Valanarasu, Peniel Argaw, Timothy Ossowski, Cliff Wong, Naoto Usuyama, Maximilian Rokuss, Ryan D'Cunha, Akira Nishii, Brian Piening, Tristan Naumann, Serena Yeung-Levy, Carlo Bifulco, Hoifung Poon*. [[Paper]](https://arxiv.org/abs/2612.10515v1)
+- **Function-Space Temporal Self-Distillation for Policy Optimization** <2026-12-07>  
+  *Aryan Das, Arnab Bhattacharya, Vinay Kumar Verma*. [[Paper]](https://arxiv.org/abs/2610.19687v2)
+- **What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking** <2026-12-07>  
+  *Yufa Zhou, Xunjian Yin, Yichen Wang, Yu Li, Anru R. Zhang*. [[Paper]](https://arxiv.org/abs/2612.10167v1)
+- **Sample-Efficient Self-Training and Self-Play for Large Language Models** <2026-12-06>  
+  *Deep Shah, Nehal Kathrotia*. [[Paper]](https://arxiv.org/abs/2612.10086v1)
+- **Training at Long Context via an Adaptive-Size Refreshable Memory** <2026-12-06>  
+  *Farid Adilazuarda, Piotr Nawrot, Edoardo M. Ponti*. [[Paper]](https://arxiv.org/abs/2612.10052v1)
+- **When Are Finite-Sample Certificates Non-Vacuous for Verifier-Guided RLVR?** <2026-12-06>  
+  *Miaobo Hu, Shuhao Hu, Xiaobo Guo, Xin Wang, Bokun Wang, Rui Chen, Daren Zha*. [[Paper]](https://arxiv.org/abs/2609.33662v3)
+- **Calibrating LLM Explanations to Human Decisions with Reinforcement Learning** <2026-12-06>  
+  *Dong Shu, Ziyang Guo, Negar Kamali, Matthew Groh, Jessica Hullman*. [[Paper]](https://arxiv.org/abs/2610.17306v4)
+- **Selective Off-Policy Reference Tuning with Plan Guidance** <2026-12-06>  
+  *Anh Duc, Tien-Phat Nguyen, Thien Huu Nguyen, Linh Ngo Van, Trung Le*. [[Paper]](https://arxiv.org/abs/2605.11505v4)
+- **Verifier Errors in RLVR: Reward Hacking, Limits of Feedback, and Selective Control** <2026-12-05>  
+  *Christian Moya, Elliott Thornley, Guang Lin*. [[Paper]](https://arxiv.org/abs/2609.35677v2)
+- **GeoMin: Data-Efficient Semi-Supervised RLVR via Geometric Distribution Modeling** <2026-12-05>  
+  *Guangcheng Zhu, Shenzhi Yang, Haobo Wang, Xing Zheng, Yingfan MA, Xuening Feng, Zhongqi Chen, Kai Tang, Zhengqing Zang, Bowen Song, Weiqiang Wang, Gang Chen*. [[Paper]](https://arxiv.org/abs/2606.04516v2)
+- **GRPO Beyond English: A Large-Scale Study of GRPO in Non-English and Multilingual Settings** <2026-12-04>  
+  *Konstantin Dobler, Federico Scozzafava, Jonathan Janke, Mohamed Ali, Simon Lehnerer*. [[Paper]](https://arxiv.org/abs/2608.13698v2)
 - **Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows** <2026-12-04>  
   *Adrien Goldszal, Malte Franke, Andreas Krause*. [[Paper]](https://arxiv.org/abs/2612.07744v1)
 - **NAS-PO: Native Attention-Strategy Policy Optimization for Vision-Language Models** <2026-12-04>  
