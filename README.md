@@ -4553,6 +4553,9 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
 3. **Probe with Participation Trophies: Random-Reward RL as a Probe of LLM Capability.**  <2026.10>  
     *Yu Mao, Lei Yu, Zining Zhu, Yusheng Zheng, Haohang Li, Freda Shi, Yutong Yin, Zhaoran Wang, Jingcheng Niu.*  **arXiv**  
     [[Paper]](https://arxiv.org/abs/2610.01066) [[Code]](https://github.com/mynotwo/rl-random-prob)
+4. **Tail-Likelihood Reinforcement Learning.**  <2026.09>  
+    *Shrinivas Ramasubramanian, Daman Arora, Fahim Tajwar, Guanning Zeng, Qingyang Wu, Zhongzhu Zhou, Chenfeng Xu, Haiwen Feng, Yuda Song, Aarti Singh, Ruslan Salakhutdinov, J. Andrew Bagnell, Jeff Schneider, Andrea Zanette.*  **arXiv**  
+    [[Paper]](https://arxiv.org/abs/2609.02987) [[Code]](https://github.com/Zanette-Labs/TailRL)
 
 <h4>2025</h4>
 
