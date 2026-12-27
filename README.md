@@ -4650,6 +4650,12 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
    *Jiate Liu, Yiqin Zhu, Kaiwen Xiao, Qiang Fu, Xiao Han, Wei Yang, Deheng Ye.* **TMLR 2023**  
    [[Paper]](https://arxiv.org/abs/2307.04349) [[Code]](https://github.com/Zyq-scut/RLTF)
 
+<h4>2020</h4>
+
+1. **Mastering Complex Control in MOBA Games with Deep Reinforcement Learning** <2019.12>
+   *Deheng Ye, Zhao Liu, Mingfei Sun, Bei Shi, Peilin Zhao, Hao Wu, Hongsheng Yu, Shaojie Yang, Xipeng Wu, Qingwei Guo, Qiaobo Chen, Yinyuting Yin, Hao Zhang, Tengfei Shi, Liang Wang, Qiang Fu, Wei Yang, Lanxiao Huang.* **AAAI 2020**
+   [[Paper]](https://arxiv.org/abs/1912.09729)
+
 
 ---
 
