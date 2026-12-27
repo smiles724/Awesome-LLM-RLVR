@@ -4736,6 +4736,12 @@ RLVR is a rapidly evolving paradigm for aligning LLMs through **external reward 
 ---
 <h3 id="mllm">Multimodal LLM</h3>
 
+<h4>2026</h4>
+
+1. **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model.**  <2026.10><br>
+    *Khai Loong Aw, Klemen Kotar, Baihan Zhang, Yifan Liu, Lilian Chen, Atlas Kazemian, Rahul Venkatesh, Daniel Yamins.*  **arXiv**<br>
+    [[Paper]](https://arxiv.org/abs/2610.32177) [[Code]](https://github.com/neuroailab/psi-0.6)
+
 <h4>2025</h4>
 
 1. *SRPO: Enhancing Multimodal LLM Reasoning via Reflection-Aware Reinforcement Learning.***  <2025.06> 
