@@ -35,17 +35,19 @@ def filter_recent(entries):
 
 
 # --- Format Markdown Entries ---
+arxiv_id_pattern = re.compile(r"arxiv\.org/(?:abs|pdf)/([^\s)\]]+?)(?:v\d+)?(?:\.pdf)?(?=[\s)\]]|$)")
+
+
 def format_paper(entry):
     title = entry.title.strip().replace('\n', ' ')
     authors = ', '.join(a.name for a in entry.authors)
     date = entry.updated.split("T")[0]
-    return f"- **{title}** <{date}>  \n  *{authors}*. [[Paper]]({entry.link})"
+    match = arxiv_id_pattern.search(entry.link)
+    link = f"https://arxiv.org/abs/{match.group(1)}" if match else entry.link
+    return f"- **{title}** <{date}>  \n  *{authors}*. [[Paper]]({link})"
 
 
 # --- Skip papers the README already lists ---
-arxiv_id_pattern = re.compile(r"arxiv\.org/(?:abs|pdf)/([^\s)\]]+?)(?:v\d+)?(?:\.pdf)?(?=[\s)\]]|$)")
-
-
 def arxiv_ids(text):
     return set(arxiv_id_pattern.findall(text))
 
