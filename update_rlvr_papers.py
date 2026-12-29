@@ -42,6 +42,26 @@ def format_paper(entry):
     return f"- **{title}** <{date}>  \n  *{authors}*. [[Paper]]({entry.link})"
 
 
+# --- Skip papers the README already lists ---
+arxiv_id_pattern = re.compile(r"arxiv\.org/(?:abs|pdf)/([^\s)\]]+?)(?:v\d+)?(?:\.pdf)?(?=[\s)\]]|$)")
+
+
+def arxiv_ids(text):
+    return set(arxiv_id_pattern.findall(text))
+
+
+def filter_new(entries, listed_ids):
+    new_papers = []
+    seen = set(listed_ids)
+    for e in entries:
+        ids = arxiv_ids(e.link)
+        if ids & seen:
+            continue
+        seen |= ids
+        new_papers.append(e)
+    return new_papers
+
+
 # --- Inject into README ---
 def update_readme(new_papers):
     with open("README.md", "r", encoding="utf-8") as f:
@@ -53,6 +73,8 @@ def update_readme(new_papers):
         idx = len(lines)
         lines.append(f"\n{section_marker}\n")
 
+    new_papers = filter_new(new_papers, arxiv_ids("".join(lines)))
+
     # Insert papers
     papers_md = [format_paper(p) + "\n" for p in new_papers]
     updated_lines = lines[:idx + 1] + papers_md + lines[idx + 1:]
@@ -60,10 +82,12 @@ def update_readme(new_papers):
     with open("README.md", "w", encoding="utf-8") as f:
         f.writelines(updated_lines)
 
+    return new_papers
+
 
 # --- Run ---
 if __name__ == "__main__":
     entries = fetch_arxiv_results()
     recent = filter_recent(entries)
-    update_readme(recent)
-    print(f"Inserted {len(recent)} recent papers.")
+    inserted = update_readme(recent)
+    print(f"Inserted {len(inserted)} recent papers ({len(recent) - len(inserted)} already listed).")
